@@ -187,8 +187,9 @@ formulario.addEventListener("submit", function(event) {
     try {
         const nome = descricao.value;
         const qtd = Number(quantidade.value);
-        const preco = Number(valor.value);
-
+       const preco = Number(
+    valor.value.trim().replace(",", ".")
+);
         validarProduto(nome, qtd, preco);
 
         if (codigoEmEdicao === null) {
