@@ -4,7 +4,7 @@
 // ==========================================
 
 // 1. LISTA DE PRODUTOS
-
+alert("JavaScript carregado com sucesso!");
 let produtos = [];
 let proximoCodigo = 1;
 let codigoEmEdicao = null;
